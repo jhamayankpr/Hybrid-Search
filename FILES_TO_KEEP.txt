@@ -1,0 +1,131 @@
+================================================================================
+                        FILES TO KEEP FOR SUBMISSION
+================================================================================
+
+KEEP THESE FILES:
+================================================================================
+
+Root Level:
+  ✓ README.md                    (Project description)
+  ✓ requirements.txt             (Python dependencies)
+  ✓ up.sh                        (Startup script)
+  ✓ down.sh                      (Shutdown script)
+  ✓ .gitignore                   (Git ignore file)
+
+Folders:
+  ✓ backend/                     (FastAPI backend)
+  ✓ frontend/                    (React frontend)
+  ✓ data/                        (Documents and indexes)
+  ✓ docs/                        (Documentation)
+
+Documentation Files:
+  ✓ docs/architecture.md         (System design)
+  ✓ docs/decision_log.md         (Design decisions)
+  ✓ docs/codex_log.md            (Development log)
+  ✓ docs/break_fix_log.md        (Error scenarios)
+
+Submission Guides (Optional but helpful):
+  ✓ START_SUBMISSION.md          (Where to start)
+  ✓ NEXT_STEPS.md                (Simple steps)
+  ✓ SUBMISSION_GUIDE.md          (Detailed guide)
+  ✓ QUICK_START_SUBMISSION.md    (Quick version)
+  ✓ VISUAL_GUIDE.txt             (Visual guide)
+  ✓ DO_THIS_NOW.txt              (Quick checklist)
+  ✓ FILES_TO_KEEP.txt            (This file)
+
+================================================================================
+
+DELETE THESE FILES:
+================================================================================
+
+Temporary Development Files:
+  ✗ BACKEND_STARTUP.md
+  ✗ COMPLETE_STARTUP.md
+  ✗ ERROR_FIXES.md
+  ✗ FILES_CREATED.md
+  ✗ FINAL_STATUS.md
+  ✗ GETTING_STARTED.md
+  ✗ IMPLEMENTATION_SUMMARY.md
+  ✗ PATH_FIXES_SUMMARY.md
+  ✗ QUICK_REFERENCE.md
+  ✗ READY_TO_RUN.md
+  ✗ START_HERE.md
+  ✗ STARTUP_GUIDE.md
+  ✗ SYSTEM_STATUS.md
+  ✗ TROUBLESHOOTING.md
+  ✗ TSCONFIG_FIX.md
+  ✗ VERIFICATION_CHECKLIST.md
+  ✗ FINAL_FIXES_APPLIED.md
+
+Wrapper Scripts (Optional - can delete):
+  ✗ run_ingest.py
+  ✗ run_index.py
+  ✗ run_eval.py
+
+================================================================================
+
+WHAT THE COMPANY WILL SEE:
+================================================================================
+
+When they clone your GitHub repo, they'll see:
+
+  hybrid-search/
+  ├── README.md                  ← They read this first
+  ├── requirements.txt           ← They install these
+  ├── up.sh                      ← They run this
+  ├── backend/
+  │   ├── app/
+  │   │   ├── main.py           ← FastAPI server
+  │   │   ├── search/           ← Search implementation
+  │   │   ├── db.py             ← Database
+  │   │   └── eval.py           ← Evaluation
+  │   └── tests/                ← Unit tests
+  ├── frontend/
+  │   └── Hybrid-Search/        ← React app
+  ├── data/
+  │   ├── raw/                  ← Sample documents
+  │   ├── processed/            ← Processed documents
+  │   ├── index/                ← Search indexes
+  │   ├── eval/                 ← Test queries
+  │   └── metrics/              ← Results
+  └── docs/
+      ├── architecture.md       ← System design
+      ├── decision_log.md       ← Design decisions
+      ├── codex_log.md          ← Development log
+      └── break_fix_log.md      ← Error scenarios
+
+================================================================================
+
+WHAT TO DELETE BEFORE SUBMITTING:
+================================================================================
+
+1. Open File Explorer
+2. Go to: C:\Users\jhajh\OneDrive\Desktop\Hybrid search
+3. Delete all files listed in "DELETE THESE FILES" section above
+4. Right-click each file → Delete
+
+Time: 2 minutes
+
+================================================================================
+
+AFTER DELETING:
+================================================================================
+
+Your folder should look like:
+
+  Hybrid search/
+  ├── README.md
+  ├── requirements.txt
+  ├── up.sh
+  ├── down.sh
+  ├── backend/
+  ├── frontend/
+  ├── data/
+  ├── docs/
+  ├── .git/
+  ├── .gitignore
+  └── (submission guides - optional)
+
+That's it! Clean and ready for submission.
+
+================================================================================

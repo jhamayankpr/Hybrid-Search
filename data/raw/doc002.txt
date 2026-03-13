@@ -1,0 +1,1 @@
+Deep learning is a specialized branch of machine learning that uses neural networks with multiple layers. These deep neural networks can automatically learn hierarchical representations of data, making them particularly effective for tasks like image recognition, natural language processing, and speech recognition.

@@ -1,0 +1,25 @@
+{"query_id": "q1", "query": "machine learning algorithms"}
+{"query_id": "q2", "query": "deep learning neural networks"}
+{"query_id": "q3", "query": "natural language processing"}
+{"query_id": "q4", "query": "computer vision image recognition"}
+{"query_id": "q5", "query": "data science analytics"}
+{"query_id": "q6", "query": "artificial intelligence"}
+{"query_id": "q7", "query": "supervised learning classification"}
+{"query_id": "q8", "query": "unsupervised learning clustering"}
+{"query_id": "q9", "query": "reinforcement learning agents"}
+{"query_id": "q10", "query": "transfer learning models"}
+{"query_id": "q11", "query": "convolutional neural networks"}
+{"query_id": "q12", "query": "recurrent neural networks"}
+{"query_id": "q13", "query": "transformer models attention"}
+{"query_id": "q14", "query": "feature engineering extraction"}
+{"query_id": "q15", "query": "model evaluation metrics"}
+{"query_id": "q16", "query": "hyperparameter tuning optimization"}
+{"query_id": "q17", "query": "cross validation training"}
+{"query_id": "q18", "query": "regularization overfitting"}
+{"query_id": "q19", "query": "gradient descent optimization"}
+{"query_id": "q20", "query": "backpropagation training"}
+{"query_id": "q21", "query": "embedding representations"}
+{"query_id": "q22", "query": "semantic similarity matching"}
+{"query_id": "q23", "query": "information retrieval ranking"}
+{"query_id": "q24", "query": "text classification sentiment"}
+{"query_id": "q25", "query": "named entity recognition"}

@@ -1,0 +1,1 @@
+Reinforcement learning is a type of machine learning where an agent learns to make decisions by performing actions in an environment to maximize cumulative reward. This approach has been successfully applied to game playing, robotics, and resource management problems.

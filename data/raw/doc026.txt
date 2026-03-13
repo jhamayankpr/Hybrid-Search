@@ -1,0 +1,1 @@
+ This is document 26 about neural_networks. Neural networks are computing systems inspired by biological neural networks. They consist of interconnected nodes that process information using a connectionist approach to computation. Additional context and information for document 26.

@@ -1,0 +1,1 @@
+Computer vision is an interdisciplinary field that deals with how computers can gain high-level understanding from digital images or videos. It seeks to automate tasks that the human visual system can do, including object detection, facial recognition, and autonomous vehicle navigation.

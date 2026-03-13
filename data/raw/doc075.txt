@@ -1,0 +1,1 @@
+ This is document 75 about edge_computing. Edge computing brings computation and data storage closer to the sources of data to improve response times and save bandwidth. Additional context and information for document 75.

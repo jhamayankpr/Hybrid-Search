@@ -1,0 +1,226 @@
+================================================================================
+                        SUBMISSION CHECKLIST
+================================================================================
+
+Follow this checklist to prepare your project for submission.
+
+================================================================================
+PHASE 1: CLEANUP (2 minutes)
+================================================================================
+
+Delete temporary files:
+  [ ] BACKEND_STARTUP.md
+  [ ] COMPLETE_STARTUP.md
+  [ ] ERROR_FIXES.md
+  [ ] FILES_CREATED.md
+  [ ] FINAL_STATUS.md
+  [ ] GETTING_STARTED.md
+  [ ] IMPLEMENTATION_SUMMARY.md
+  [ ] PATH_FIXES_SUMMARY.md
+  [ ] QUICK_REFERENCE.md
+  [ ] READY_TO_RUN.md
+  [ ] START_HERE.md
+  [ ] STARTUP_GUIDE.md
+  [ ] SYSTEM_STATUS.md
+  [ ] TROUBLESHOOTING.md
+  [ ] TSCONFIG_FIX.md
+  [ ] VERIFICATION_CHECKLIST.md
+  [ ] FINAL_FIXES_APPLIED.md
+  [ ] run_ingest.py
+  [ ] run_index.py
+  [ ] run_eval.py
+
+Keep these files:
+  [ ] README.md
+  [ ] requirements.txt
+  [ ] up.sh
+  [ ] down.sh
+  [ ] backend/
+  [ ] frontend/
+  [ ] data/
+  [ ] docs/
+
+================================================================================
+PHASE 2: TESTING (10 minutes)
+================================================================================
+
+Test ingest:
+  [ ] Open PowerShell
+  [ ] cd "C:\Users\jhajh\OneDrive\Desktop\Hybrid search"
+  [ ] .venv\Scripts\activate
+  [ ] python run_ingest.py
+  [ ] Verify: ✅ Documents processed: 305
+
+Test index:
+  [ ] python run_index.py
+  [ ] Verify: ✅ Indexes built and saved to data/index/
+
+Test backend:
+  [ ] python -m uvicorn backend.app.main:app --host 0.0.0.0 --port 8000
+  [ ] Verify: INFO: Uvicorn running on http://0.0.0.0:8000
+  [ ] Keep running
+
+Test frontend (NEW PowerShell):
+  [ ] cd "C:\Users\jhajh\OneDrive\Desktop\Hybrid search\frontend\Hybrid-Search"
+  [ ] npm run dev
+  [ ] Verify: Local: http://localhost:5173/
+
+Test search:
+  [ ] Open browser: http://localhost:5173
+  [ ] Search for "machine learning"
+  [ ] Verify: Results appear with scores
+
+Test evaluation (NEW PowerShell):
+  [ ] cd "C:\Users\jhajh\OneDrive\Desktop\Hybrid search"
+  [ ] .venv\Scripts\activate
+  [ ] python run_eval.py --alpha 0.5
+  [ ] Verify: Results saved to data/metrics/experiments.csv
+
+Test unit tests (NEW PowerShell):
+  [ ] cd "C:\Users\jhajh\OneDrive\Desktop\Hybrid search"
+  [ ] .venv\Scripts\activate
+  [ ] cd backend
+  [ ] pytest
+  [ ] Verify: All tests pass
+
+================================================================================
+PHASE 3: GIT SETUP (10 minutes)
+================================================================================
+
+Initialize git:
+  [ ] Stop all servers (Ctrl+C)
+  [ ] cd "C:\Users\jhajh\OneDrive\Desktop\Hybrid search"
+  [ ] git init
+  [ ] git add .
+  [ ] git commit -m "Initial commit: hybrid search system"
+
+Create GitHub repo:
+  [ ] Go to https://github.com
+  [ ] Sign in (or create account)
+  [ ] Click + → New repository
+  [ ] Name: hybrid-search
+  [ ] Description: Hybrid search engine with KPI dashboard
+  [ ] Public (checkbox)
+  [ ] Create repository
+
+Push to GitHub:
+  [ ] Copy commands from GitHub
+  [ ] Paste in PowerShell:
+      git remote add origin https://github.com/YOUR_USERNAME/hybrid-search.git
+      git branch -M main
+      git push -u origin main
+  [ ] Verify: Code appears on GitHub
+
+================================================================================
+PHASE 4: DEMO VIDEO (10 minutes)
+================================================================================
+
+Record video:
+  [ ] Press Windows Key + G
+  [ ] Show backend running
+  [ ] Show frontend at http://localhost:5173
+  [ ] Search for "machine learning"
+  [ ] Show results
+  [ ] Click "KPI" tab
+  [ ] Show metrics
+  [ ] Click "Eval" tab
+  [ ] Show evaluation results
+  [ ] Open PowerShell
+  [ ] Run: pytest backend/tests/
+  [ ] Show tests passing
+  [ ] Press Windows Key + Alt + R to stop
+
+Save video:
+  [ ] Video saved to: C:\Users\jhajh\Videos\Captures\
+  [ ] Rename to: demo.mp4 (optional)
+
+================================================================================
+PHASE 5: SUBMISSION (5 minutes)
+================================================================================
+
+Send email:
+  [ ] Open email client
+  [ ] To: [company email]
+  [ ] Subject: Hybrid Search System - Assignment Submission
+  [ ] Body:
+      Hi [Company Name],
+
+      I have completed the Hybrid Search + KPI Dashboard assignment.
+
+      GitHub Repository: https://github.com/YOUR_USERNAME/hybrid-search
+
+      The system includes:
+      - Hybrid search (BM25 + semantic search)
+      - FastAPI backend with REST API
+      - React dashboard with KPI metrics
+      - Evaluation harness with nDCG, Recall, MRR metrics
+      - Unit tests (30+ test cases)
+      - Full documentation
+
+      To run the system:
+      1. Clone the repository
+      2. Run ./up.sh (Linux/Mac) or up.bat (Windows)
+      3. Open http://localhost:5173
+
+      All requirements from the assignment have been implemented.
+
+      Best regards,
+      [Your Name]
+
+  [ ] Attach: demo.mp4 (optional)
+  [ ] Send
+
+================================================================================
+FINAL VERIFICATION
+================================================================================
+
+Before submitting, verify:
+
+  [ ] All temporary files deleted
+  [ ] README.md is complete
+  [ ] docs/ folder has all 4 files:
+      - architecture.md
+      - decision_log.md
+      - codex_log.md
+      - break_fix_log.md
+  [ ] backend/ folder has all code
+  [ ] frontend/ folder has all code
+  [ ] data/ folder has:
+      - raw/ (305 documents)
+      - processed/ (docs.jsonl)
+      - index/ (bm25 and vector)
+      - eval/ (queries.jsonl and qrels.json)
+      - metrics/ (experiments.csv)
+  [ ] All tests pass
+  [ ] GitHub repo created and public
+  [ ] Code pushed to GitHub
+  [ ] Demo video recorded
+  [ ] Email sent to company
+
+================================================================================
+DONE! 🎉
+================================================================================
+
+You're ready for submission!
+
+The company will:
+  1. Look at your GitHub repository
+  2. Clone your code
+  3. Run ./up.sh
+  4. Test the system
+  5. Review your code
+  6. Watch your demo video
+
+Everything is ready.
+
+================================================================================
+TOTAL TIME: ~37 minutes
+================================================================================
+
+Questions? See:
+  - NEXT_STEPS.md (simple)
+  - SUBMISSION_GUIDE.md (detailed)
+  - QUICK_START_SUBMISSION.md (quick)
+  - VISUAL_GUIDE.txt (visual)
+
+================================================================================
